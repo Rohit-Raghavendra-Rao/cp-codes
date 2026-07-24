@@ -1,0 +1,16 @@
+# Handle text files automatically and normalize to LF in the repo
+* text=auto
+
+# Explicitly force LF for files that must run on Linux/macOS
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Explicitly force CRLF for files that must run on Windows
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Denote binary files so Git never touches their line endings
+*.png binary
+*.jpg binary
+*.gif binary
+*.pdf binary
